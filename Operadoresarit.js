@@ -32,3 +32,5 @@ num2*=2;
 num2*=2;
 num2*=2;
 console.log(num2);
+
+console.log("Programação")
