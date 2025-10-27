@@ -35,3 +35,4 @@ console.log(num2);
 
 console.log("Programação")
 console.log ("Realizando nova atualização")
+console.log ("Corrigindo Commit")
