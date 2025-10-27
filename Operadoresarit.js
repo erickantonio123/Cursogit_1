@@ -34,3 +34,4 @@ num2*=2;
 console.log(num2);
 
 console.log("Programação")
+console.log ("Realizando nova atualização")
