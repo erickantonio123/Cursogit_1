@@ -36,3 +36,10 @@ console.log(num2);
 console.log("Programação")
 console.log ("Realizando nova atualização")
 console.log ("Corrigindo Commit")
+
+
+const teste1 =  Number (prompt ('Digite um número'))
+const teste2 =  Number (prompt ('Digite um número'))
+const resultado = teste1 +  teste2;
+
+alert(` O resultado é  ${resultado}` )
